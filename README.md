@@ -80,3 +80,13 @@ Download or clone the library from:
 [https://github.com/masihch/DGUS-Async-Arduino](https://github.com/masihch/DGUS-Async-Arduino)
 
 Then add it to your Arduino IDE:
+
+## 📞 Support & Contact
+
+Got questions? Stuck somewhere? Or just want to say hi?
+
+Feel free to reach out to me on Instagram. I'm happy to help, chat about HMI, or just geek out over embedded systems.
+
+**📱 Instagram:** [@sobhansh_2005](https://instagram.com/sobhansh_2005)
+
+> I may not have all the answers, but I'll try my best to help — or at least point you in the right direction. Don't be shy!
