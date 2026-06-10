@@ -88,3 +88,4 @@ Got questions? Stuck somewhere? Or just want to say hi?
 Feel free to reach out to me on Instagram. I'm happy to help, chat about HMI, or just geek out over embedded systems.
 
 **📱 Instagram:** [@sobhansh_2005](https://instagram.com/sobhansh_2005)
+🔗 LinkedIn: [Sobhan Shahali](https://www.linkedin.com/in/sobhan-shahali)
